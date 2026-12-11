@@ -52,3 +52,7 @@ Windows 側で動かしている [Strata](https://github.com/Niko1221/Strata) �
   推奨サンプリング（`temperature 1.0`, `presence_penalty 1.5` など）を既定で入れるため、通常のリクエストでは MTP が効きません。
   リクエストで `"temperature": 0, "presence_penalty": 0` を指定すると MTP が効きます（RTX 5060 Ti 16GB で約 50 → 76 tok/s）。
 - Qwen3.6 は回答の前に thinking を出力するので、`max_tokens` が小さいと回答が空になります。
+
+## ライセンス
+
+[MIT](LICENSE)
